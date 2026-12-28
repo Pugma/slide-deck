@@ -1,0 +1,14 @@
+pre-commit:
+  parallel: true
+  commands:
+    format:
+      run: mise exec -- pnpm fmt:check
+    lint:
+      run: mise exec -- pnpm lint:check
+
+pre-push:
+  commands:
+    typecheck:
+      run: mise exec -- pnpm check
+    build:
+      run: mise exec -- pnpm build
