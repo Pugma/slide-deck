@@ -157,3 +157,9 @@ vite.config.ts.timestamp-*
 .nx/migrate-runs
 
 /slides
+
+# Cloudflare
+.cloudflare/
+.wrangler/
+.dev.vars*
+!.dev.vars.example

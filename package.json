@@ -5,14 +5,17 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
+    "check": "astro check",
     "build": "astro build",
-    "preview": "astro preview",
-    "format": "oxfmt",
-    "format:check": "oxfmt --check",
-    "lint": "oxlint --deny-warnings",
-    "typecheck": "astro check",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "lint": "oxlint --fix",
+    "lint:check": "oxlint --deny-warnings",
     "test": "vitest run",
-    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm build"
+    "preview": "astro build && astro preview",
+    "astro": "astro",
+    "deploy": "astro build && cf deploy dist",
+    "deploy:dry-run": "astro build && cf deploy dist --dry-run"
   },
   "dependencies": {
     "astro": "^7.5.2"
@@ -21,6 +24,7 @@
     "@astrojs/check": "^0.9.12",
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
+    "cf": "^1.4.0",
     "oxfmt": "^0.84.0",
     "oxlint": "^1.99.0",
     "typescript": "^6.0.3",

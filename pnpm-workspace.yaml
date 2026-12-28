@@ -1,2 +1,6 @@
 minimumReleaseAge: 4320
 minimumReleaseAgeExcludePrune: true
+
+allowBuilds:
+  workerd: false
+  esbuild: true
