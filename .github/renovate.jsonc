@@ -1,0 +1,12 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "enabledManagers": ["mise", "npm", "github-actions"],
+  "minimumReleaseAge": "3 days",
+  "extends": [
+    "config:recommended",
+    "local>Pugma/slide-deck//.github/renovate/commit-message.jsonc",
+    "local>Pugma/slide-deck//.github/renovate/labels.jsonc",
+    "local>Pugma/slide-deck//.github/renovate/mise.jsonc",
+    "local>Pugma/slide-deck//.github/renovate/npm.jsonc",
+  ],
+}
