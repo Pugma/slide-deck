@@ -9,8 +9,8 @@ pre-commit:
 pre-push:
   commands:
     typecheck:
-      run: mise exec -- pnpm check
+      run: SLIDES_DIR=fixtures mise exec -- pnpm check
     test:
       run: mise exec -- pnpm test
     build:
-      run: mise exec -- pnpm build
+      run: SLIDES_DIR=fixtures mise exec -- pnpm build

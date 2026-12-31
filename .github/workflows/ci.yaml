@@ -14,6 +14,7 @@ jobs:
     env:
       MISE_LOCKED: "1"
       ASTRO_TELEMETRY_DISABLED: "1"
+      SLIDES_DIR: fixtures
     steps:
       - uses: actions/checkout@v7.0.1
         with:

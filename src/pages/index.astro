@@ -1,3 +1,12 @@
+---
+import { getCollection } from "astro:content";
+import { readPresentation } from "../presentation";
+
+const presentations = (await getCollection("presentations")).map((entry) =>
+  readPresentation(entry, import.meta.env.BASE_URL),
+);
+---
+
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -8,7 +17,15 @@
   <body>
     <main>
       <h1>Slides</h1>
-      <p>No presentations yet.</p>
+      {presentations.length ? (
+        <ul>
+          {presentations.map(({ metadata }) => (
+            <li>{metadata.title}</li>
+          ))}
+        </ul>
+      ) : (
+        <p>No presentations yet.</p>
+      )}
     </main>
   </body>
 </html>
