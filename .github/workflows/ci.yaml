@@ -23,4 +23,5 @@ jobs:
       - run: pnpm fmt:check
       - run: pnpm lint:check
       - run: pnpm check
+      - run: pnpm test
       - run: pnpm deploy:dry-run

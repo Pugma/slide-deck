@@ -10,5 +10,7 @@ pre-push:
   commands:
     typecheck:
       run: mise exec -- pnpm check
+    test:
+      run: mise exec -- pnpm test
     build:
       run: mise exec -- pnpm build
